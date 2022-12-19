@@ -35,11 +35,3 @@
 ## 2) Search
 
 * User will be able to search for a video by video title and view the results. 
-
-## 3) Bookmarks
-
-* Users will be able to bookmark a story and create a reading list.
-
-## 4) Search 
-
-* Users will be able to search a story by tag, author name, and story title.
