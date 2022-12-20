@@ -14,12 +14,18 @@
 * User can update and delete videos they hosted in the profile page.
 * When a video is viewed, the view count increases. 
 
-## 3. Subscribers
+
+## 3. Comments 
+
+* Any logged in user can leave comments on a video. If the user owns the video, the comment will be specially flagged to specify that it is the owner.
+* A logged in user that is also the owner of a comment can update/delete that comment.
+
+## 4. Subscribers
 
 * Users can subscribe and unsubscribe to another user.
 * Users will be able to see a list of users that they follow. 
 
-## 4. Likes/Dislikes
+## 5. Likes/Dislikes
 
 * Users can like and dislike a video.
 * Each video will render out the current like/dislike count.
