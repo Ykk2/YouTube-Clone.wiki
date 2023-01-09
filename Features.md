@@ -2,7 +2,7 @@
 
 ## 1. New account creation, login, logout, and demo login
 
-* Users can use a demo log in to create their own profile.
+* Users can use a demo login to create their own profile.
 * Logged in users have access to a profile page that shows a list of videos they hosted
 * Logged out users are directed to the home page.
 * Visitors can use the demo login to try the site. 
@@ -17,17 +17,17 @@
 
 ## 3. Comments 
 
-* Any logged in user can leave comments on a video. If the user owns the video, the comment will be specially flagged to specify that it is the owner.
+* Any logged in user can leave comments on a video. 
 * A logged in user that is also the owner of a comment can update/delete that comment.
 
 ## 4. Subscribers
 
 * Users can subscribe and unsubscribe to another user.
-* Users will be able to see a list of videos from users that they follow. 
+* Users will be able to see a list of videos from users that they subscribed to. 
 
 ## 5. Likes/Dislikes
 
-* Users can like and dislike a video.
+* Logged in users can like and dislike a video.
 * Each video will render out the current like/dislike count.
 
 
