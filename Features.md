@@ -23,7 +23,7 @@
 ## 4. Subscribers
 
 * Users can subscribe and unsubscribe to another user.
-* Users will be able to see a list of users that they follow. 
+* Users will be able to see a list of videos from users that they follow. 
 
 ## 5. Likes/Dislikes
 
