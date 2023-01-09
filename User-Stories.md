@@ -31,7 +31,7 @@
 
 * A logged in user can also unsubscribe to an already subscribed to user.
 
-* A logged in user will be able to see a list of the users they follow/
+* A logged in user will be able to see a list of videos from the subscribed to users.
 
 
 
